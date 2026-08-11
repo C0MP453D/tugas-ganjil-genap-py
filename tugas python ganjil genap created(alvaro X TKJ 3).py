@@ -1,4 +1,4 @@
-print("tugas alvaro")
+print("tugas alvaro x tkj 3")
 print('Masukkan nilai awal dan nilai akhir')
 
 nilai_awal = int(input(' nilai awal: '))
